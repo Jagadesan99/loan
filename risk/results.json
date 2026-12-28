@@ -1,0 +1,75 @@
+{
+  "contract_only": {
+    "auc": 0.6203,
+    "ks": 0.191,
+    "brier": 0.2012
+  },
+  "extended": {
+    "auc": 0.775,
+    "ks": 0.4229,
+    "brier": 0.1677
+  },
+  "auc_delta_interval": [
+    0.1145,
+    0.1946
+  ],
+  "bands": [
+    {
+      "band": 1,
+      "n": 200,
+      "bad": 130,
+      "observed": 0.65,
+      "predicted": 0.6622
+    },
+    {
+      "band": 2,
+      "n": 200,
+      "bad": 75,
+      "observed": 0.375,
+      "predicted": 0.4127
+    },
+    {
+      "band": 3,
+      "n": 200,
+      "bad": 49,
+      "observed": 0.245,
+      "predicted": 0.2392
+    },
+    {
+      "band": 4,
+      "n": 200,
+      "bad": 33,
+      "observed": 0.165,
+      "predicted": 0.1268
+    },
+    {
+      "band": 5,
+      "n": 200,
+      "bad": 13,
+      "observed": 0.065,
+      "predicted": 0.0476
+    }
+  ],
+  "prior_scenarios": [
+    {
+      "assumed_rate": 0.05,
+      "weighted_mean": 0.0516,
+      "auc": 0.775
+    },
+    {
+      "assumed_rate": 0.1,
+      "weighted_mean": 0.1017,
+      "auc": 0.775
+    },
+    {
+      "assumed_rate": 0.2,
+      "weighted_mean": 0.2001,
+      "auc": 0.775
+    },
+    {
+      "assumed_rate": 0.3,
+      "weighted_mean": 0.2977,
+      "auc": 0.775
+    }
+  ]
+}
